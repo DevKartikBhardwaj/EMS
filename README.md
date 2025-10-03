@@ -13,7 +13,7 @@
    2. View a list of all employees.
 
 # Technology Stack:
-  1. Front-End: React JS: A popular JavaScript library for building dynamic and interactive user interfaces.
+  1. Front-End: React.JS: A popular JavaScript library for building dynamic and interactive user interfaces.
   2. Back-End: Spring Boot: A powerful Java framework for building robust and scalable web applications.
   3. Database: MySQL is a suitable database management system to store and manage employee data.
 
